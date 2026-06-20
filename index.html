@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adnan H. Binmahfoudh — Computer Science student focused on AI, cryptography, and strategy.">
+  <title>Adnan H. Binmahfoudh | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#hero" class="nav__logo">A. Binmahfoudh</a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. Hero -->
+    <section class="hero section" id="hero">
+      <div class="container hero__inner fade-in">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Portfolio</p>
+          <h1 class="hero__name">Adnan H. Binmahfoudh</h1>
+          <p class="hero__tagline">Computer Science Student | AI &amp; Cryptography | Aspiring Strategy Consultant</p>
+          <p class="hero__intro">Bridging technical depth with strategic thinking to solve complex problems in AI, security, and digital transformation.</p>
+          <a href="#contact" class="btn btn--primary">Get in Touch</a>
+        </div>
+        <div class="hero__photo-wrapper">
+          <div class="hero__photo" id="profile-photo" role="img" aria-label="Profile photo placeholder">
+            <!-- Replace background-image in CSS or add an <img> inside -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">About</span>
+          <h2 class="section__title">Background &amp; Focus</h2>
+        </header>
+        <div class="about__content fade-in">
+          <p>I'm a Computer Science student at Michigan State University with a growing focus on AI, cryptography, and digital transformation. During my internship at the Technology Innovation Institute's Cryptography Center in Abu Dhabi, I worked on privacy-preserving machine learning for brain tumor detection using Fully Homomorphic Encryption. I'm driven by curiosity, comfortable working across technical and strategic problems, and always looking for the next challenge.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">Experience</span>
+          <h2 class="section__title">Professional Journey</h2>
+        </header>
+        <ol class="timeline fade-in">
+
+          <li class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <article class="timeline__card">
+              <time class="timeline__date" datetime="2024-06/2024-08">Jun – Aug 2024</time>
+              <h3 class="timeline__role">Intern, Cryptography Center</h3>
+              <p class="timeline__org">Technology Innovation Institute · Abu Dhabi</p>
+              <ul class="timeline__details">
+                <li>Built a privacy-preserving ML pipeline for brain tumor classification using Fully Homomorphic Encryption</li>
+                <li>Used Pandas, NumPy, and Scikit-learn for data processing and model development</li>
+                <li>Collaborated with the cloud team on secure data handling</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <article class="timeline__card">
+              <time class="timeline__date" datetime="2023-08/2023-12">Aug – Dec 2023</time>
+              <h3 class="timeline__role">Leadership Program</h3>
+              <p class="timeline__org">National Society of Leadership and Success</p>
+              <ul class="timeline__details">
+                <li>Completed leadership training covering goal-setting, accountability, and team collaboration</li>
+              </ul>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Projects -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">Projects</span>
+          <h2 class="section__title">Selected Work</h2>
+        </header>
+        <div class="projects__grid fade-in">
+
+          <article class="project-card">
+            <div class="project-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+            </div>
+            <h3 class="project-card__title">Touchless Hand Sanitizer Dispenser</h3>
+            <p class="project-card__desc">Arduino and ultrasonic sensor project that detects hand proximity and triggers dispensing automatically — a practical IoT solution for hygiene automation.</p>
+            <span class="project-card__tag">Hardware / IoT</span>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 class="project-card__title">Antique Shop Website</h3>
+            <p class="project-card__desc">Freelance project delivering a responsive site with HTML, CSS, and JavaScript — featuring product categorization and inventory management for a private client.</p>
+            <span class="project-card__tag">Web Development</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">Skills</span>
+          <h2 class="section__title">Capabilities</h2>
+        </header>
+        <div class="skills__grid fade-in">
+
+          <div class="skills__group">
+            <h3 class="skills__group-title">Languages</h3>
+            <ul class="skills__list">
+              <li>Python</li>
+              <li>C++</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>C</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__group-title">Tools &amp; Libraries</h3>
+            <ul class="skills__list">
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Scikit-learn</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__group-title">Other</h3>
+            <ul class="skills__list">
+              <li>Machine Learning</li>
+              <li>Leadership</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Education -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">Education</span>
+          <h2 class="section__title">Academic Background</h2>
+        </header>
+        <article class="education__card fade-in">
+          <div class="education__main">
+            <h3 class="education__degree">B.S. Computer Science</h3>
+            <p class="education__school">Michigan State University</p>
+          </div>
+          <div class="education__meta">
+            <span class="education__dates">2022 – 2026</span>
+            <span class="education__gpa">GPA 3.5 / 4.0</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Testimonial -->
+    <section class="section" id="testimonial">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">Testimonial</span>
+          <h2 class="section__title">What Colleagues Say</h2>
+        </header>
+        <blockquote class="testimonial fade-in">
+          <p class="testimonial__quote">&ldquo;I had the pleasure of working with Adnan during his internship&hellip; From day one, Adnan impressed me with his ability to quickly grasp complex concepts and apply them to real-world problems.&rdquo;</p>
+          <footer class="testimonial__author">
+            <cite>Victor Sucasas Iglesias</cite>
+            <span class="testimonial__role">Senior Director, Technology Innovation Institute Cryptography Research Centre</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 8. Contact -->
+    <section class="section section--alt section--contact" id="contact">
+      <div class="container">
+        <header class="section__header fade-in">
+          <span class="section__label">Contact</span>
+          <h2 class="section__title">Let's Connect</h2>
+        </header>
+        <div class="contact__content fade-in">
+          <p class="contact__intro">Open to internships, consulting opportunities, and meaningful conversations at the intersection of technology and strategy.</p>
+          <div class="contact__links">
+            <a href="mailto:adnan2003bm@gmail.com" class="contact__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              adnan2003bm@gmail.com
+            </a>
+            <a href="#" class="contact__link" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Adnan H. Binmahfoudh. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
